@@ -1,6 +1,6 @@
 {
   "source": {"name":"Metron","url":"https://metron.cloud","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/"},
-  "syncedAt": "2026-12-16T22:32:12.845Z",
+  "syncedAt": "2026-12-23T20:22:24.753Z",
   "noCover": [],
   "entries": [
     {"id":"metron-18395","title":"5 Ronin","year":2012,"publisher":"Marvel Comics","characters":["Deadpool","Hulk","Wolverine"],"image":"https://static.metron.cloud/media/issue/2026/12/04/5_Ronin_2011_TPB_digital-Empire_001.jpg"},
@@ -177,6 +177,7 @@
     {"id":"metron-5973","title":"Earth 2","year":2013,"publisher":"DC Comics","characters":["Batman","Catwoman","Joker","Wonder Woman"],"image":"https://static.metron.cloud/media/issue/2023/11/01/3368548-01.jpg"},
     {"id":"metron-5977","title":"Earth 2: World's End","year":2015,"publisher":"DC Comics","characters":["Batman","Catwoman","Joker"],"image":"https://static.metron.cloud/media/issue/2023/11/01/4558185-01.jpg"},
     {"id":"metron-18414","title":"Edge of Spider-Verse","year":2023,"publisher":"Marvel Comics","characters":["Spider-Man"],"image":"https://static.metron.cloud/media/issue/2026/12/05/cover-9781302947170-submission.jpg"},
+    {"id":"metron-18603","title":"Elektra Lives Again","year":1990,"publisher":"Marvel Comics","characters":["Daredevil"],"image":"https://static.metron.cloud/media/issue/2026/12/20/5eb2910a53b94412b4d923186933b4cd.jpg"},
     {"id":"metron-15285","title":"Emma Frost: The White Queen","year":2026,"publisher":"Marvel Comics","characters":["Wolverine","X-Men"],"image":"https://static.metron.cloud/media/issue/2026/02/20/cover_cI9DUmc.jpg"},
     {"id":"metron-3582","title":"Eternals","year":2021,"publisher":"Marvel Comics","characters":["Avengers","Captain America","Iron Man"],"image":"https://static.metron.cloud/media/issue/2022/07/05/eternals-tpb-1.png"},
     {"id":"metron-15236","title":"Eternals by Neil Gaiman","year":2008,"publisher":"Marvel Comics","characters":["Avengers","Iron Man"],"image":"https://static.metron.cloud/media/issue/2026/02/14/cover_lfN5RGV.jpg"},
@@ -192,6 +193,7 @@
     {"id":"metron-9830","title":"Flash Rogues: Reverse-Flash","year":2019,"publisher":"DC Comics","characters":["Batman"],"image":"https://static.metron.cloud/media/issue/2025/01/05/flash_rogues-reverse-flash.jpg"},
     {"id":"metron-18116","title":"From the DC Vault: Death in the Family: Robin Lives!","year":2025,"publisher":"DC Comics","characters":["Batman","Joker","Superman"],"image":"https://static.metron.cloud/media/issue/2026/11/10/9781799500957.jpg"},
     {"id":"metron-18497","title":"Future State Batman: Dark Detective","year":2021,"publisher":"DC Comics","characters":["Batman","Catwoman","Harley Quinn","Superman"],"image":"https://static.metron.cloud/media/issue/2026/12/14/dark-cover.jpg"},
+    {"id":"metron-18566","title":"Future State: The Next Batman","year":2021,"publisher":"DC Comics","characters":["Catwoman"],"image":"https://static.metron.cloud/media/issue/2026/12/16/cover-candidate-bb7b5c36-35d3-491b-b1ff-3ed535657129-1.jpg"},
     {"id":"metron-15750","title":"Galaxy: As the World Falls Down","year":2026,"publisher":"DC Comics","characters":["Superman"],"image":"https://static.metron.cloud/media/issue/2026/05/06/ded17e35a160407a93bc5991b64ae751.jpg"},
     {"id":"metron-8914","title":"Ghost Rider, Wolverine, Punisher: Hearts of Darkness","year":1991,"publisher":"Marvel Comics","characters":["Wolverine"],"image":"https://static.metron.cloud/media/issue/2024/10/24/Ghost_Rider--Wolverine--Punisher_-_Hearts_of_Darkness_-_00_-_FC.jpg"},
     {"id":"metron-12157","title":"Giant-Size Marvel Omnibus","year":2025,"publisher":"Marvel Comics","characters":["Avengers","Captain America","Daredevil","Fantastic Four","Guardians of the Galaxy","Hulk","Iron Man","Spider-Man","Wolverine","X-Men"],"image":"https://static.metron.cloud/media/issue/2025/05/30/0466aa058f874189a46ede7ee75727f5.jpg"},
@@ -214,6 +216,7 @@
     {"id":"metron-14675","title":"Hellverine","year":2025,"publisher":"Marvel Comics","characters":["Wolverine","X-Men"],"image":"https://static.metron.cloud/media/issue/2026/01/17/cover_sl3MMRP.jpg"},
     {"id":"metron-3546","title":"Heroes at Home","year":2021,"publisher":"Marvel Comics","characters":["Captain America","Hulk","Spider-Man","Wolverine"],"image":"https://static.metron.cloud/media/issue/2022/06/26/HaH_2021_01.jpg"},
     {"id":"metron-9832","title":"Heroes in Crisis: The Price and Other Stories","year":2019,"publisher":"DC Comics","characters":["Batman","Superman","Wonder Woman"],"image":"https://static.metron.cloud/media/issue/2025/01/05/heroes-in-crisis-the-price-and-other-tales.jpg"},
+    {"id":"metron-18620","title":"House of M","year":2008,"publisher":"Marvel Comics","characters":["Avengers","Captain America","Daredevil","Hulk","Iron Man","Spider-Man","Wolverine","X-Men"],"image":"https://static.metron.cloud/media/issue/2026/12/21/cover-candidate-e063b20a-25f4-4442-bb1a-c7fe72914373-0.jpg"},
     {"id":"metron-15158","title":"Hulk by John Byrne and Ron Garney","year":2011,"publisher":"Marvel Comics","characters":["Avengers","Captain America","Hulk","Iron Man","Spider-Man","Wolverine"],"image":"https://static.metron.cloud/media/issue/2026/02/09/cover_bWAGR6B.jpg"},
     {"id":"metron-8852","title":"Hulk: Season One","year":2012,"publisher":"Marvel Comics","characters":["Hulk"],"image":"https://static.metron.cloud/media/issue/2024/10/21/Hulk_Season_One-Zone-_000.jpg"},
     {"id":"metron-15156","title":"Incredible Hulk","year":2023,"publisher":"Marvel Comics","characters":["Hulk","Spider-Man"],"image":"https://static.metron.cloud/media/issue/2026/02/09/cover.jpg"},
