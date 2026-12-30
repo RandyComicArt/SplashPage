@@ -5,472 +5,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
   },
-  "updatedAt": "2026-12-23T20:22:24.900Z",
+  "updatedAt": "2026-12-30T23:28:33.819Z",
   "range": {
-    "from": "2026-12-09",
-    "to": "2027-01-13"
+    "from": "2026-12-16",
+    "to": "2027-01-20"
   },
   "items": [
-    {
-      "id": 186500,
-      "title": "Action Comics (2016) #1105",
-      "series": "Action Comics",
-      "number": "1105",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/action-1105.jpg"
-    },
-    {
-      "id": 187666,
-      "title": "Barbara Gordon: Breakout (2026) #8",
-      "series": "Barbara Gordon: Breakout",
-      "number": "8",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/89ab07776c2b4d7bb1c495275f3865f6.jpg"
-    },
-    {
-      "id": 185861,
-      "title": "Batgirl (2025) #26",
-      "series": "Batgirl",
-      "number": "26",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/26/32199784cc0842a59a386009b8a2de63.jpg"
-    },
-    {
-      "id": 187667,
-      "title": "Batman & Robin: Year One – Dynamic Duos (2026) #5",
-      "series": "Batman & Robin: Year One – Dynamic Duos",
-      "number": "5",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/bed1b12c7cf747ccaa621df5d2c6ec3b.jpg"
-    },
-    {
-      "id": 187654,
-      "title": "Black Cat (2025) #17",
-      "series": "Black Cat",
-      "number": "17",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/9999762f99474f1a93cf8b342442768a.jpg"
-    },
-    {
-      "id": 187655,
-      "title": "Black Panther / Namor: Doomed (2026) #4",
-      "series": "Black Panther / Namor: Doomed",
-      "number": "4",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/767d63b2cf404a1982954425c3609385.jpg"
-    },
-    {
-      "id": 187883,
-      "title": "Blood & Thunder (2025) #20",
-      "series": "Blood & Thunder",
-      "number": "20",
-      "publisher": "Image Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/27/154167e4585e47ba8b6e2e8fa629c643.jpg"
-    },
-    {
-      "id": 187656,
-      "title": "Captain America (2025) #18",
-      "series": "Captain America",
-      "number": "18",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/0460d72cf3a74b3c9b47dea7189b3fa5.jpg"
-    },
-    {
-      "id": 187668,
-      "title": "Clayface: Celebrity Dirt (2026) #6",
-      "series": "Clayface: Celebrity Dirt",
-      "number": "6",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/b6c0f657ca724594859884280a400bc3.jpg"
-    },
-    {
-      "id": 187705,
-      "title": "Cyberpunk 2077: Jayk's Case (2026) #2",
-      "series": "Cyberpunk 2077: Jayk's Case",
-      "number": "2",
-      "publisher": "Dark Horse Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/c43d7172ea3343f790d0aad6e42dc59c.jpg"
-    },
-    {
-      "id": 187669,
-      "title": "Emperor Aquaman (2026) #24",
-      "series": "Emperor Aquaman",
-      "number": "24",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/f4b6ef0d6a5a4bd893e972e8589911e1.jpg"
-    },
-    {
-      "id": 187682,
-      "title": "Exquisite Corpses: Lone Gunman (2026) #2",
-      "series": "Exquisite Corpses: Lone Gunman",
-      "number": "2",
-      "publisher": "Image Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/81e181ec40734854af5d2ca87e033557.jpg"
-    },
-    {
-      "id": 187493,
-      "title": "Fugitive X-Force (2027) #1",
-      "series": "Fugitive X-Force",
-      "number": "1",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/28dcde7243094cc1be08114af460b9f1.jpg"
-    },
-    {
-      "id": 187657,
-      "title": "Gambit Gone (2026) #4",
-      "series": "Gambit Gone",
-      "number": "4",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/eb5859a1bc15496bbed4f7198ae7101a.jpg"
-    },
-    {
-      "id": 187670,
-      "title": "Green Lantern Corps (2025) #23",
-      "series": "Green Lantern Corps",
-      "number": "23",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/499709974d5748e2b779c547765845e5.jpg"
-    },
-    {
-      "id": 187671,
-      "title": "Hitman: It Was the Nineties Special (2027) #1",
-      "series": "Hitman: It Was the Nineties Special",
-      "number": "1",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/hitman-nineties-1.jpg"
-    },
-    {
-      "id": 187672,
-      "title": "Legion of Super-Heroes (2026) #4",
-      "series": "Legion of Super-Heroes",
-      "number": "4",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/losh-4.jpg"
-    },
-    {
-      "id": 187658,
-      "title": "Marvel Zombies: War Zone (2026) #4",
-      "series": "Marvel Zombies: War Zone",
-      "number": "4",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/43d521ab07ea486783d5f6116a20935b.jpg"
-    },
-    {
-      "id": 187713,
-      "title": "No Gods, No Masters (2026) #4",
-      "series": "No Gods, No Masters",
-      "number": "4",
-      "publisher": "BOOM! Studios",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/25/f859415b1a2e4546977ecdd5116cc94b.jpg"
-    },
-    {
-      "id": 187659,
-      "title": "Punisher (2026) #11",
-      "series": "Punisher",
-      "number": "11",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/0f09a0164c60455f9a1a87a2c5c74f25.jpg"
-    },
-    {
-      "id": 187695,
-      "title": "Sonic the Hedgehog (2018) #92",
-      "series": "Sonic the Hedgehog",
-      "number": "92",
-      "publisher": "IDW Publishing",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/41050780c7be43e1aa1a9e56b9892a8e.jpg"
-    },
-    {
-      "id": 190424,
-      "title": "Spider-Man '94 Annual (2027) #1",
-      "series": "Spider-Man '94 Annual",
-      "number": "1",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/06/f6094ca0a48b4b37851b04dd6cb84ac1.jpg"
-    },
-    {
-      "id": 187660,
-      "title": "Spider-Man: Incursions (2027) #1",
-      "series": "Spider-Man: Incursions",
-      "number": "1",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/e282ed4e38754a698f50f88fcafafc39.jpg"
-    },
-    {
-      "id": 187696,
-      "title": "Star Trek: Red Shirts –- Ghost of the 21st Century (2026) #5",
-      "series": "Star Trek: Red Shirts –- Ghost of the 21st Century",
-      "number": "5",
-      "publisher": "IDW Publishing",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/st-ghost-century-5.jpg"
-    },
-    {
-      "id": 187661,
-      "title": "Star Wars: The Book of Boba Fett (2026) #7",
-      "series": "Star Wars: The Book of Boba Fett",
-      "number": "7",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/916303decf2e4b418339075b46acede8.jpg"
-    },
-    {
-      "id": 187706,
-      "title": "Star-Crossed (2026) #4",
-      "series": "Star-Crossed",
-      "number": "4",
-      "publisher": "Dark Horse Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/f9449fb4df9e4d6484e96d2087de6b65.jpg"
-    },
-    {
-      "id": 187697,
-      "title": "Starship Godzilla: Invasion X (2026) #3",
-      "series": "Starship Godzilla: Invasion X",
-      "number": "3",
-      "publisher": "IDW Publishing",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/e2f0ab1b3adf496e9778e1762243cef2.jpg"
-    },
-    {
-      "id": 185920,
-      "title": "Stuff of Nightmares: The Hoodie (2026) #1",
-      "series": "Stuff of Nightmares: The Hoodie",
-      "number": "1",
-      "publisher": "BOOM! Studios",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/05/6585c129fa7f4a3a8653de776ec67b0d.jpg"
-    },
-    {
-      "id": 187673,
-      "title": "Supergirl (2025) #20",
-      "series": "Supergirl",
-      "number": "20",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/ff270522badf4d56b79bd76d1d8d0c3f.jpg"
-    },
-    {
-      "id": 187674,
-      "title": "Teen Titans (2026) #4",
-      "series": "Teen Titans",
-      "number": "4",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/0c340ab780764f199c74714ec0cc9e63.jpg"
-    },
-    {
-      "id": 187698,
-      "title": "Teenage Mutant Ninja Turtles: Holiday Special (2026) #1",
-      "series": "Teenage Mutant Ninja Turtles: Holiday Special",
-      "number": "1",
-      "publisher": "IDW Publishing",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/5b8d96c14b1b429b84bcf603412dd24f.jpg"
-    },
-    {
-      "id": 187662,
-      "title": "The Amazing Spider-Man (2025) #1005",
-      "series": "The Amazing Spider-Man",
-      "number": "1005",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/53bd6d3a383440c4a92d837b5a091f7c.jpg"
-    },
-    {
-      "id": 185171,
-      "title": "The Department of Truth (2020) #40",
-      "series": "The Department of Truth",
-      "number": "40",
-      "publisher": "Image Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/09/26/aa4975f9238f4bcb894fd344bd3d9d7a.jpg"
-    },
-    {
-      "id": 187675,
-      "title": "The Doom Patrol (2026) #4",
-      "series": "The Doom Patrol",
-      "number": "4",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/d4706ce2a8ee4bf0a27c415ad61bdf88.jpg"
-    },
-    {
-      "id": 187676,
-      "title": "The Fury of Firestorm (2026) #9",
-      "series": "The Fury of Firestorm",
-      "number": "9",
-      "publisher": "DC Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/27/1b6339a5b3cc4ed6b1a21bf8151fa3f5.jpg"
-    },
-    {
-      "id": 187707,
-      "title": "The Ones II: The Other Ones (2026) #1",
-      "series": "The Ones II: The Other Ones",
-      "number": "1",
-      "publisher": "Dark Horse Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/0097297bce1d4618917ba8efb2cd21bf.jpg"
-    },
-    {
-      "id": 187686,
-      "title": "The Power Fantasy (2024) #17",
-      "series": "The Power Fantasy",
-      "number": "17",
-      "publisher": "Image Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/c37c45c26ce04998afcd49eb9280d121.jpg"
-    },
-    {
-      "id": 187687,
-      "title": "The Princess Murders (2026) #1",
-      "series": "The Princess Murders",
-      "number": "1",
-      "publisher": "Image Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/25f5cd6496014c4bb97d0136c8de9eb5.jpg"
-    },
-    {
-      "id": 187708,
-      "title": "Three Worlds / Three Moons: Arrivals (2026) #2",
-      "series": "Three Worlds / Three Moons: Arrivals",
-      "number": "2",
-      "publisher": "Dark Horse Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/f3c8725b9a394f20bd8fd70eff8e17fb.jpg"
-    },
-    {
-      "id": 187663,
-      "title": "Wade Wilson: Deadpool (2026) #11",
-      "series": "Wade Wilson: Deadpool",
-      "number": "11",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/9fc744d6d55b49649fab9cb3a7aaf9bd.jpg"
-    },
-    {
-      "id": 187664,
-      "title": "X-Men (2024) #42",
-      "series": "X-Men",
-      "number": "42",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/xmen-42-fixed.jpg"
-    },
-    {
-      "id": 187699,
-      "title": "You'll Never Leave This Place Alive (2026) #2",
-      "series": "You'll Never Leave This Place Alive",
-      "number": "2",
-      "publisher": "IDW Publishing",
-      "storeDate": "2026-12-09",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/10/24/8a100d14dfba4820802082a469f3b701.jpg"
-    },
-    {
-      "id": 187665,
-      "title": "Your Friendly Neighborhood Spider-Man (2027) #1",
-      "series": "Your Friendly Neighborhood Spider-Man",
-      "number": "1",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-09",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/05/1071f89ec8e54b31aec31a352adaaf61.jpg"
-    },
-    {
-      "id": 190312,
-      "title": "Captain America TPB (2026) #2",
-      "series": "Captain America",
-      "number": "2",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-15",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-ff0b3207-3a0a-4d3a-bdd7-1a1d792d2c04-0.jpg"
-    },
-    {
-      "id": 190317,
-      "title": "Moonstar: Edge of Doubt TPB (2026) #1",
-      "series": "Moonstar: Edge of Doubt",
-      "number": "1",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-15",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-e6443709-2c04-4832-b35d-2db5d57e6636-0.jpg"
-    },
-    {
-      "id": 190316,
-      "title": "Sorcerer Supreme: Rise of the Scarlet Witch TPB (2026) #1",
-      "series": "Sorcerer Supreme: Rise of the Scarlet Witch",
-      "number": "1",
-      "publisher": "Marvel Comics",
-      "storeDate": "2026-12-15",
-      "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-b9f9a2d2-f2e3-44d2-abf1-da51414e8768-0.jpg"
-    },
     {
       "id": 185496,
       "title": "Absolute Batman: Beyond Ark M (2027) #1",
@@ -1012,6 +552,16 @@
       "image": "https://static.metron.cloud/media/issue/2026/11/23/9781506755236-cover.jpg"
     },
     {
+      "id": 191894,
+      "title": "Marvel Multiverse: Incursions Infinity Comic (2026) Digital Chapter #4",
+      "series": "Marvel Multiverse: Incursions Infinity Comic",
+      "number": "4",
+      "publisher": "Marvel Comics",
+      "storeDate": "2026-12-22",
+      "coverDate": "2027-02-01",
+      "image": "https://static.metron.cloud/media/issue/2026/12/29/5f1cddece0584271a9392428082b1c50.jpg"
+    },
+    {
       "id": 185858,
       "title": "100 Bullets: The US of Anger (2026) #6",
       "series": "100 Bullets: The US of Anger",
@@ -1382,6 +932,16 @@
       "image": "https://static.metron.cloud/media/issue/2026/12/21/zatanna-9.jpg"
     },
     {
+      "id": 191895,
+      "title": "Marvel Multiverse: Incursions Infinity Comic (2026) Digital Chapter #5",
+      "series": "Marvel Multiverse: Incursions Infinity Comic",
+      "number": "5",
+      "publisher": "Marvel Comics",
+      "storeDate": "2026-12-29",
+      "coverDate": "2027-02-01",
+      "image": "https://static.metron.cloud/media/issue/2026/12/29/ab3813e8e6444749a809cadd06f567d4.jpg"
+    },
+    {
       "id": 188953,
       "title": "Crimes Against Nature (2026) #4",
       "series": "Crimes Against Nature",
@@ -1439,7 +999,7 @@
       "publisher": "Marvel Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/jean-grey-2.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/64bc7a45182e4869a31cf639d75ec2ab.jpg"
     },
     {
       "id": 188958,
@@ -1459,7 +1019,7 @@
       "publisher": "Marvel Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/44a0605dde8d4fc4b4fe321dc8348509.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/0662b30d9f194293b2d6ed5189dd186a.jpg"
     },
     {
       "id": 188970,
@@ -1469,7 +1029,7 @@
       "publisher": "Marvel Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/acaccb3368d94acdabd6555c978b9d90.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/6f57bb5187834688b8f42a7773045ab1.jpg"
     },
     {
       "id": 188973,
@@ -1492,16 +1052,6 @@
       "image": "https://static.metron.cloud/media/issue/2026/11/12/dcd908116df940e0a13627ef18ea2cf9.jpg"
     },
     {
-      "id": 156430,
-      "title": "RoboWolf (2025) #3",
-      "series": "RoboWolf",
-      "number": "3",
-      "publisher": "Dark Horse Comics",
-      "storeDate": "2026-12-30",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2025/10/18/494001ef69d2414da0d60e85c6698933.jpg"
-    },
-    {
       "id": 188960,
       "title": "Savage Dragon (1993) #284",
       "series": "Savage Dragon",
@@ -1509,7 +1059,7 @@
       "publisher": "Image Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/10bb49b7cf6648dc839a5bbb058e52ea.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/30/savage-dragon-284.jpg"
     },
     {
       "id": 188961,
@@ -1529,7 +1079,7 @@
       "publisher": "Marvel Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/3fb9877876ac4f17aac44abfcdce1208.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/9c281224c85a4577a463f35b67ef1173.jpg"
     },
     {
       "id": 188962,
@@ -1549,17 +1099,7 @@
       "publisher": "Marvel Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/4c77e3e032f34957bc360292e292ad67.jpg"
-    },
-    {
-      "id": 188964,
-      "title": "White Sky (2026) #8",
-      "series": "White Sky",
-      "number": "8",
-      "publisher": "Image Comics",
-      "storeDate": "2026-12-30",
-      "coverDate": "2026-12-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/a802c3568fda4148bbb60956039b67ad.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/7c68bca183c54ec69ab3d61f5461a410.jpg"
     },
     {
       "id": 188969,
@@ -1569,7 +1109,7 @@
       "publisher": "Marvel Comics",
       "storeDate": "2026-12-30",
       "coverDate": "2027-02-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/8da37e5d2ad548c994a6bee63543d984.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/6a0b77497f464b2ca78c8d59a51e8860.jpg"
     },
     {
       "id": 190314,
@@ -1602,16 +1142,6 @@
       "image": "https://static.metron.cloud/media/issue/2026/12/04/cover-candidate-bde92f6f-9363-4cec-ab61-39c08991a6be-0.jpg"
     },
     {
-      "id": 188992,
-      "title": "100 Bullets: The US of Anger (2026) #7",
-      "series": "100 Bullets: The US of Anger",
-      "number": "7",
-      "publisher": "DC Comics",
-      "storeDate": "2027-01-06",
-      "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/893037abac0645bb8da624d1de906a02.jpg"
-    },
-    {
       "id": 185859,
       "title": "Absolute Green Lantern (2025) #21",
       "series": "Absolute Green Lantern",
@@ -1629,7 +1159,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/6229748545624ca99acc5f70761187bb.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/72b0cd0a6a7f444da9966b3570e4c59c.jpg"
     },
     {
       "id": 188995,
@@ -1639,7 +1169,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/a718b1e164d34c1688b1b80564bc4c49.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/2aa3646d53724090ae856fe7f542e96e.jpg"
     },
     {
       "id": 188996,
@@ -1649,7 +1179,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/ef3a7c0224674107a0fb0b5603a3057e.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/b163a8b737504866b0f812b4d0c46375.jpg"
     },
     {
       "id": 183535,
@@ -1819,7 +1349,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/ac349d9636ac4cb8b8da60af06947a86.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/80e708d679f94347ba4d0e29cb89b751.jpg"
     },
     {
       "id": 189256,
@@ -1839,7 +1369,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/cbb9cbe77d5a46219b14da8326b34303.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/0ffe07f214da4e9eb005996d13586d98.jpg"
     },
     {
       "id": 185913,
@@ -1899,7 +1429,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/29c5650a0aad438c8c8c83b45ac029f5.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/7f67544e27a0473485f3b32afc0730c5.jpg"
     },
     {
       "id": 188990,
@@ -1929,7 +1459,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/12/9a588622027146cbae29bc38802170fc.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/d9420734ada2446abd3e53cfdceeb17a.jpg"
     },
     {
       "id": 189007,
@@ -1998,7 +1528,8 @@
       "number": "4",
       "publisher": "DC Comics",
       "storeDate": "2027-01-06",
-      "coverDate": "2027-03-01"
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/c10efe64eeee4916b3bdbb123aa04642.jpg"
     },
     {
       "id": 188991,
@@ -2061,6 +1592,16 @@
       "image": "https://static.metron.cloud/media/issue/2026/03/27/4cd91e2f09f644ec9bd454c5fa522a50.jpg"
     },
     {
+      "id": 188964,
+      "title": "White Sky (2026) #8",
+      "series": "White Sky",
+      "number": "8",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-06",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/12/a802c3568fda4148bbb60956039b67ad.jpg"
+    },
+    {
       "id": 189260,
       "title": "Wolverine (2024) #31",
       "series": "Wolverine",
@@ -2118,7 +1659,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/ee96f5b0c205470ba1cfbc69f81aff90.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/a1cbafb7b6b7461b9d4538c92500e6b5.jpg"
     },
     {
       "id": 189358,
@@ -2128,7 +1669,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/16ee0c01fc644cbd96378f68b96d4d06.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/2d36c9ba4f264a45a2e5b5cf7a2d10d4.jpg"
     },
     {
       "id": 189359,
@@ -2138,7 +1679,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/0f9555acdb644a35a436e67d4ab4be03.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/5a9d12e4925249579a4b07f8378020f7.jpg"
     },
     {
       "id": 189381,
@@ -2217,7 +1758,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/4c273667ce2c4301a09ffc9fddffc3ea.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/6fee6405e59c43989fbcc1d39dcf1715.jpg"
     },
     {
       "id": 189383,
@@ -2237,7 +1778,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/6bf1e5000e1748878390766687503d1c.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/gl-corps-24-fixed.jpg"
     },
     {
       "id": 189301,
@@ -2277,7 +1818,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/102f6329bc0c41acbc73832b609b18a6.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/9b71f849929e4920bfebaea167ab6d70.jpg"
     },
     {
       "id": 189390,
@@ -2356,7 +1897,8 @@
       "number": "21",
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
-      "coverDate": "2027-03-01"
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/15834ea94a134dfcb932c8500f83c74e.jpg"
     },
     {
       "id": 189365,
@@ -2366,7 +1908,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/351145492a97424382a3720432bbc7eb.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/d6e9fb3ec9364304ab0555eac36d5576.jpg"
     },
     {
       "id": 188843,
@@ -2386,7 +1928,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/0c15070efd124c1b8500d1dae7c7c2c4.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/b7e6f24421f649eba00095f19ef4f7dd.jpg"
     },
     {
       "id": 189394,
@@ -2406,7 +1948,7 @@
       "publisher": "DC Comics",
       "storeDate": "2027-01-13",
       "coverDate": "2027-03-01",
-      "image": "https://static.metron.cloud/media/issue/2026/11/19/b80ee4a264ef417bb1924b28e2b33ac0.jpg"
+      "image": "https://static.metron.cloud/media/issue/2026/12/25/a8ec287e0b9c45bf92d0c1edb2d753d8.jpg"
     },
     {
       "id": 189376,
@@ -2517,6 +2059,636 @@
       "storeDate": "2027-01-13",
       "coverDate": "2027-01-01",
       "image": "https://static.metron.cloud/media/issue/2026/11/20/acc3e000ba04417c853c7d135489f384.jpg"
+    },
+    {
+      "id": 189444,
+      "title": "Absolute Black Canary (2027) #1",
+      "series": "Absolute Black Canary",
+      "number": "1",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/9a7ed512c22941a5be9fdc7672a742aa.jpg"
+    },
+    {
+      "id": 185215,
+      "title": "Absolute Catwoman (2026) #5",
+      "series": "Absolute Catwoman",
+      "number": "5",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/09/26/bc04a06c6e5e47e183fe6eabeacddb62.jpg"
+    },
+    {
+      "id": 189445,
+      "title": "Absolute Flash (2025) #23",
+      "series": "Absolute Flash",
+      "number": "23",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/b8efa700aa83449cad31176ff91c37c3.jpg"
+    },
+    {
+      "id": 189485,
+      "title": "Any Given Smile (2026) #4",
+      "series": "Any Given Smile",
+      "number": "4",
+      "publisher": "IDW Publishing",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/5242ee7df7ef4a408652440256ac8cb1.jpg"
+    },
+    {
+      "id": 189459,
+      "title": "Avengers: Incursions (2027) #1",
+      "series": "Avengers: Incursions",
+      "number": "1",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/ce10e55d180b454a81a57e2dfe07fd42.jpg"
+    },
+    {
+      "id": 189446,
+      "title": "Batman / Superman: World's Finest (2022) #59",
+      "series": "Batman / Superman: World's Finest",
+      "number": "59",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/35615c3774ac4d70b953b9748a6fda5d.jpg"
+    },
+    {
+      "id": 189447,
+      "title": "Batwoman (2026) #11",
+      "series": "Batwoman",
+      "number": "11",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/d77dced1dab34490b4ceb8bbf29d9ddb.jpg"
+    },
+    {
+      "id": 187902,
+      "title": "Black Tower: The Raven Conspiracy (2026) #5",
+      "series": "Black Tower: The Raven Conspiracy",
+      "number": "5",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/27/9d1333a88dc64f2aae4479912f0a5d26.jpg"
+    },
+    {
+      "id": 189460,
+      "title": "Black Widow: Black, White & Red Room (2027) #2",
+      "series": "Black Widow: Black, White & Red Room",
+      "number": "2",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/0c8b9daa69664ae4ba9d673bf212774b.jpg"
+    },
+    {
+      "id": 187903,
+      "title": "Bleeding Hearts (2026) #10",
+      "series": "Bleeding Hearts",
+      "number": "10",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/10/27/e473d0ec5a1a456ca337b244eba158d3.jpg"
+    },
+    {
+      "id": 189448,
+      "title": "Catwoman (2018) #95",
+      "series": "Catwoman",
+      "number": "95",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/c3ac4a29f1ff492685eac3c8f290c15d.jpg"
+    },
+    {
+      "id": 189429,
+      "title": "Chainkata (2026) #3",
+      "series": "Chainkata",
+      "number": "3",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/74a4397795eb4117abd016c3a243b3a4.jpg"
+    },
+    {
+      "id": 189431,
+      "title": "Crowbound (2026) #5",
+      "series": "Crowbound",
+      "number": "5",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/02cb592bc4e1407886b3e6e59251051f.jpg"
+    },
+    {
+      "id": 187732,
+      "title": "Dark Knights of Steel II (2026) #6",
+      "series": "Dark Knights of Steel II",
+      "number": "6",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/10/25/c6d378043d28434481026fe104535e48.jpg"
+    },
+    {
+      "id": 189449,
+      "title": "Deathstroke: The Terminator (2026) #11",
+      "series": "Deathstroke: The Terminator",
+      "number": "11",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/ba10b9790b654ee2b19e400a05fc963c.jpg"
+    },
+    {
+      "id": 189450,
+      "title": "Detective Comics (2016) #1117",
+      "series": "Detective Comics",
+      "number": "1117",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/05f85d799ae5408f8bdb68fbd2461707.jpg"
+    },
+    {
+      "id": 189451,
+      "title": "End of Life (2026) #12",
+      "series": "End of Life",
+      "number": "12",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/8fcc2b97a1614a91b9b75eb2788c7f5e.jpg"
+    },
+    {
+      "id": 185480,
+      "title": "Escape (2025) #11",
+      "series": "Escape",
+      "number": "11",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2026-11-01",
+      "image": "https://static.metron.cloud/media/issue/2026/09/28/0582ab89aff14cba9bc274989585dd08.jpg"
+    },
+    {
+      "id": 189432,
+      "title": "Exquisite Corpses: Lone Gunman (2026) #3",
+      "series": "Exquisite Corpses: Lone Gunman",
+      "number": "3",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/b11c872fac6943e3be0d713fd67e6c70.jpg"
+    },
+    {
+      "id": 185776,
+      "title": "Exquisite Corpses: Rascal Randy (2026) #5",
+      "series": "Exquisite Corpses: Rascal Randy",
+      "number": "5",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/10/03/43d9ae36a87e451fa01bbf372ac600fc.jpg"
+    },
+    {
+      "id": 189461,
+      "title": "Fantastic Four (2025) #21",
+      "series": "Fantastic Four",
+      "number": "21",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/fantastic-four-21.jpg"
+    },
+    {
+      "id": 187887,
+      "title": "Fireborn (2026) #7",
+      "series": "Fireborn",
+      "number": "7",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/10/27/fdad924e56154f589159e92d9b7fe087.jpg"
+    },
+    {
+      "id": 189462,
+      "title": "Fugitive X-Force (2027) #2",
+      "series": "Fugitive X-Force",
+      "number": "2",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/c38b44ce4d344035a15637914bff340c.jpg"
+    },
+    {
+      "id": 189463,
+      "title": "Gambit: Wanted (2026) #5",
+      "series": "Gambit: Wanted",
+      "number": "5",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/1b0ba403b9164826a4508814e69b532a.jpg"
+    },
+    {
+      "id": 189452,
+      "title": "Gangs of Gotham (2027) #3",
+      "series": "Gangs of Gotham",
+      "number": "3",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/d2fe6b2bfb6c4f39ad536fa28f322cc9.jpg"
+    },
+    {
+      "id": 189434,
+      "title": "Gehenna: Lust for Conquest (2027) #1",
+      "series": "Gehenna: Lust for Conquest",
+      "number": "1",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/614f75c16844450d9a17e1ff1b154a19.jpg"
+    },
+    {
+      "id": 189453,
+      "title": "Green Lantern: Doomed Cosmos (2027) #1",
+      "series": "Green Lantern: Doomed Cosmos",
+      "number": "1",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/78c92a7f653e484793feb268c651222e.jpg"
+    },
+    {
+      "id": 145395,
+      "title": "Ice Cream Man (2018) #46",
+      "series": "Ice Cream Man",
+      "number": "46",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2025/05/08/77c92581730044b6979d290e98cfaaed.jpg"
+    },
+    {
+      "id": 189435,
+      "title": "If Destruction Be Our Lot (2026) #8",
+      "series": "If Destruction Be Our Lot",
+      "number": "8",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/15e4b967be304ecfa19540fdbda97355.jpg"
+    },
+    {
+      "id": 189436,
+      "title": "Innen (2027) #1",
+      "series": "Innen",
+      "number": "1",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/innen-1.jpg"
+    },
+    {
+      "id": 189464,
+      "title": "Iron Man (2026) #15",
+      "series": "Iron Man",
+      "number": "15",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/5d8316c33e2046cba4a16bc0251db877.jpg"
+    },
+    {
+      "id": 174672,
+      "title": "Kaya (2022) #38",
+      "series": "Kaya",
+      "number": "38",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/10/19/0726IM0471.jpg"
+    },
+    {
+      "id": 188957,
+      "title": "King Spawn (2021) #62",
+      "series": "King Spawn",
+      "number": "62",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/12/king-spawn-62.jpg"
+    },
+    {
+      "id": 189454,
+      "title": "Lobo (2026) #11",
+      "series": "Lobo",
+      "number": "11",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/4a3a365fc18040cf8cea4fd3452a8325.jpg"
+    },
+    {
+      "id": 184977,
+      "title": "Lost Fantasy (2025) #15",
+      "series": "Lost Fantasy",
+      "number": "15",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/09/23/cb9c81d954d840f397f74e785d116998.jpg"
+    },
+    {
+      "id": 189498,
+      "title": "Magic: The Gathering – Mage of Zhalfir (2027) #1",
+      "series": "Magic: The Gathering – Mage of Zhalfir",
+      "number": "1",
+      "publisher": "Dark Horse Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/magic-zhalfir-1.jpg"
+    },
+    {
+      "id": 189465,
+      "title": "Midnight Fantastic Four (2026) #4",
+      "series": "Midnight Fantastic Four",
+      "number": "4",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/f38c7cfff6e14a4eaf4cffb2af90588d.jpg"
+    },
+    {
+      "id": 189466,
+      "title": "Miles Morales: Spider-Man (2026) #6",
+      "series": "Miles Morales: Spider-Man",
+      "number": "6",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/77aefb4da580493a95ac65a4fd22d38e.jpg"
+    },
+    {
+      "id": 189455,
+      "title": "New Titans (2026) #43",
+      "series": "New Titans",
+      "number": "43",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/c79832fa25294399a8a130ee7b71e3b2.jpg"
+    },
+    {
+      "id": 189456,
+      "title": "Nightwing (2016) #146",
+      "series": "Nightwing",
+      "number": "146",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/dc3ddbee2067455ebd3d7493b88bb67c.jpg"
+    },
+    {
+      "id": 189437,
+      "title": "Ofiusa (2026) #5",
+      "series": "Ofiusa",
+      "number": "5",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/d18e4ae5ff334bd58135f60072c8e85c.jpg"
+    },
+    {
+      "id": 189497,
+      "title": "Power Rangers Unlimited (2026) #7",
+      "series": "Power Rangers Unlimited",
+      "number": "7",
+      "publisher": "BOOM! Studios",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/f402523d70fc476d8703ac324edb6f21.jpg"
+    },
+    {
+      "id": 189467,
+      "title": "Punisher (2026) #13",
+      "series": "Punisher",
+      "number": "13",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/punisher-13.jpg"
+    },
+    {
+      "id": 189438,
+      "title": "Radiant Black (2021) #46",
+      "series": "Radiant Black",
+      "number": "46",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/radiant-black-46.jpg"
+    },
+    {
+      "id": 189486,
+      "title": "Sonic the Hedgehog (2018) #93",
+      "series": "Sonic the Hedgehog",
+      "number": "93",
+      "publisher": "IDW Publishing",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/89840a4dfc804aae80433fac943d907a.jpg"
+    },
+    {
+      "id": 187892,
+      "title": "Spawn (1992) #382",
+      "series": "Spawn",
+      "number": "382",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/10/27/5751ee1637ef4ab5964e60a2e37f0a5d.jpg"
+    },
+    {
+      "id": 189468,
+      "title": "Spectacular Spider-Man (2027) #8",
+      "series": "Spectacular Spider-Man",
+      "number": "8",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/spec-sm-8.jpg"
+    },
+    {
+      "id": 189469,
+      "title": "Spider-Man / Hulk: Fire and Brimstone (2026) #5",
+      "series": "Spider-Man / Hulk: Fire and Brimstone",
+      "number": "5",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/a8c40b3ded2449638af25a2744ca5092.jpg"
+    },
+    {
+      "id": 189470,
+      "title": "Spider-Punk (2027) #1",
+      "series": "Spider-Punk",
+      "number": "1",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/d42529f550d5460b83411296c5f899cc.jpg"
+    },
+    {
+      "id": 189487,
+      "title": "Star Trek (2026) #4",
+      "series": "Star Trek",
+      "number": "4",
+      "publisher": "IDW Publishing",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/91e6e3c7010a4b238148953c8d8e61e3.jpg"
+    },
+    {
+      "id": 189471,
+      "title": "Star Wars: Ahsoka – Escape from Thrawn (2027) #1",
+      "series": "Star Wars: Ahsoka – Escape from Thrawn",
+      "number": "1",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/5cd0cd307c1b4cc0b87243b4cb4a3273.jpg"
+    },
+    {
+      "id": 189457,
+      "title": "Superman Unlimited (2025) #21",
+      "series": "Superman Unlimited",
+      "number": "21",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/7aa67dd88f69479cb5fa8191e059728a.jpg"
+    },
+    {
+      "id": 189488,
+      "title": "Tales of the Teenage Mutant Ninja Turtles: Tear in Time (2026) #2",
+      "series": "Tales of the Teenage Mutant Ninja Turtles: Tear in Time",
+      "number": "2",
+      "publisher": "IDW Publishing",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/81728aca147a4341bda215322bf9fb67.jpg"
+    },
+    {
+      "id": 189472,
+      "title": "The Amazing Spider-Man (2025) #1008",
+      "series": "The Amazing Spider-Man",
+      "number": "1008",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/f545dfeb12724d16ae99feab9c8a1da3.jpg"
+    },
+    {
+      "id": 189439,
+      "title": "The Eye Collector (2026) #8",
+      "series": "The Eye Collector",
+      "number": "8",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/8732aa01b71a4dbbbaa9c07fdc6e1d50.jpg"
+    },
+    {
+      "id": 189440,
+      "title": "The Forgotten Five (2026) #2",
+      "series": "The Forgotten Five",
+      "number": "2",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/b346241cd9594f9584ff0dd715b61f44.jpg"
+    },
+    {
+      "id": 189441,
+      "title": "The Scorched (2022) #59",
+      "series": "The Scorched",
+      "number": "59",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/98dd31595c8d477db0d477f3ef75ed0e.jpg"
+    },
+    {
+      "id": 173266,
+      "title": "The Seasons (2025) #13",
+      "series": "The Seasons",
+      "number": "13",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/07/30/33e6597bdca84cf2b3e3108858df02cb.jpg"
+    },
+    {
+      "id": 189473,
+      "title": "Thor (2025) #805",
+      "series": "Thor",
+      "number": "805",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/b7c52f9fe69f4a89a5ce534e9c0aac8b.jpg"
+    },
+    {
+      "id": 189474,
+      "title": "Uncanny X-Men (2024) #42",
+      "series": "Uncanny X-Men",
+      "number": "42",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/12/05/uncanny-xmen-42-fixed.jpg"
+    },
+    {
+      "id": 189443,
+      "title": "Witchblade (2024) #28",
+      "series": "Witchblade",
+      "number": "28",
+      "publisher": "Image Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-01-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/767654575b894ac2aa51d8e77a1213de.jpg"
+    },
+    {
+      "id": 189458,
+      "title": "Wonder Woman (2023) #41",
+      "series": "Wonder Woman",
+      "number": "41",
+      "publisher": "DC Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/50c9de9f0dd74c8da988969aea728276.jpg"
+    },
+    {
+      "id": 189475,
+      "title": "Your Friendly Neighborhood Spider-Man (2027) #2",
+      "series": "Your Friendly Neighborhood Spider-Man",
+      "number": "2",
+      "publisher": "Marvel Comics",
+      "storeDate": "2027-01-20",
+      "coverDate": "2027-03-01",
+      "image": "https://static.metron.cloud/media/issue/2026/11/20/9b7a453cf67d436da553a8fc62243a9d.jpg"
     }
   ]
 }
